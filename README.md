@@ -3,11 +3,7 @@ Jamsite starter with webpack integration.
 
 ## Install
 
-Install `jamsite-cli` globally:
-
-`npm i -g @jamsite/jamsite-cli`
-
-Install npm depencencies:
+Install npm dependencies:
 
 `npm i`
 
@@ -24,3 +20,7 @@ Run site in development mode:
 Run site with node inspector enabled (chrome://inspect/):
 
 `npm run inspect`
+
+Build static files into `dest` directory:
+
+`npm run build`
